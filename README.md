@@ -16,7 +16,7 @@ A Streamlit chat interface sends each user message to a compiled LangGraph workf
 4. A **responder LLM** answers grounded strictly in the tool output.
 5. `MemorySaver` checkpoints state per `thread_id`; the UI shows chat history, tokens/cost, tool logs, and a pre-filled ticket form.
 
-## Architecture Diagram
+## Architecture Diagram ##
 
 ```text
 Streamlit app.py  (_run_graph_turn → graph.invoke with thread_id)
